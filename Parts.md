@@ -14,4 +14,6 @@ This is a listing of all the parts I plan to make as part of the the MechanicalA
 
 
 ## Arm
-- TODO
+- Base
+  - [Click here to access design in Onshape](https://cad.onshape.com/documents/6ec7c175b33a6572bb242552/w/f52ecc3acbd8abf83b5fc245/e/7eb7323db3b094bd660525e0)
+
