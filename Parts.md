@@ -3,7 +3,7 @@ This is a listing of all the parts I plan to make as part of the the MechanicalA
 
 ## Claw V1
 - Top Thing (palm?)
-
+  - [Click here to access design in Onshape](https://cad.onshape.com/documents/f20b26e866f24648ab1235fc/w/2906295063db4e8a02213d33/e/c2dc1c2ed23830e28aacbc66)
 - Finger 1
 - Finger 2
 - Joint 1
