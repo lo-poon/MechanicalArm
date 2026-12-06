@@ -7,10 +7,10 @@ This is a mechanical arm that is joystick controlled and is able to pick stuff u
 ## Arm Base
 - [Click here to access design](https://cad.onshape.com/documents/6ec7c175b33a6572bb242552/w/f52ecc3acbd8abf83b5fc245/e/7eb7323db3b094bd660525e0)
 
-## Claw Design Sketch (drawing is not accurate)
-| Version | Sketch | Parts |
-| ------- | ------ | ----- |
-| V1 | <a href="./sketch.jpg"><img src="./sketch.jpg" alt="Thumbnail" width="150"></a> | [Claw V1](./Parts.md#claw) |
+## Claw Design (drawing is not accurate)
+| Version | Sketch | Parts | 
+| ------- | ------ | ----- | 
+| V1 | <a href="./sketch.jpg"><img src="./sketch.jpg" alt="Thumbnail" width="150"></a> | [Claw V1](./Parts.md#claw) | 
 
 ## Work Plan
 
