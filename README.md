@@ -10,7 +10,7 @@ This is a mechanical arm that is joystick controlled and is able to pick stuff u
 ## Claw Design Sketch (drawing is not accurate)
 | Version | Sketch | Parts |
 | ------- | ------ | ----- |
-| V1 | <a href="./sketch.jpg"><img src="./sketch.jpg" alt="Thumbnail" width="150"></a> | [Parts](./Parts.md#claw) |
+| V1 | <a href="./sketch.jpg"><img src="./sketch.jpg" alt="Thumbnail" width="150"></a> | [Claw V1](./Parts.md#claw) |
 
 ## Work Plan
 
