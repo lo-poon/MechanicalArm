@@ -1,7 +1,7 @@
 # Parts
 This is a listing of all the parts I plan to make as part of the the MechanicalArm. (See diagram for reference)
 
-## Claw 
+## Claw V1
 - Top Thing (palm?)
   - Design in progress in Onshape
 - Finger 1
